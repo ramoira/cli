@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1 — 2026-11-27
+
+- **`init` installs `DRAFTING.md` 1.3.0** (character, self-image and look as optional expression asks); a project with 1.2.0 is told to run `ramoira init` to refresh it.
+
 ## 0.5.0 — 2026-10-14
 
 - **Spec 3.2.0.** `validate` reads 3.2.0 documents: what a rule protects, governed terms, pillar ids, affirmations; it refuses a 3.2.0 field in a document that declares an earlier version. 3.0.0 and 3.1.0 documents stay valid.
