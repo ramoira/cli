@@ -1,6 +1,6 @@
 {
   "name": "ramoira",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Draft, validate and share an open brand schema",
   "type": "module",
   "homepage": "https://ramoira.com",
@@ -22,7 +22,8 @@
   "scripts": {
     "build": "tsup",
     "dev": "tsx src/index.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
   },
   "files": [
     "dist",
@@ -40,7 +41,7 @@
     "ora": "^8.1.1"
   },
   "devDependencies": {
-    "@ramoira/schema": "github:ramoira/brand-schema-spec#a2fcad3fcb54dac1c4e42cf1cbcbebb72bc167a4",
+    "@ramoira/schema": "github:ramoira/brand-schema-spec#ed54a32e8fe40866a40d5fa7dcf88e88f62a532a",
     "@types/node": "^22.0.0",
     "tsup": "^8.3.0",
     "tsx": "^4.19.0",
